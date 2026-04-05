@@ -1,0 +1,632 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+}
+
+/* ==================== FIX: LAYOUT AGAR FOOTER LANGSUNG TERLIHAT ==================== */
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3, h4, h5, h6, strong {
+    color: rgb(193, 29, 57);
+}
+
+p, span, label, input, textarea, li {
+    color: grey;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ==================== NAVBAR STYLES ==================== */
+.navbar {
+    height: 90px;
+    background-color: white;
+    border: 2px solid pink;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 32px;
+    margin: 15px 20px;
+}
+
+.logo a {
+    font-weight: 700;
+    font-size: 2rem;
+    color: rgb(224, 103, 103);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+.nav-links li a {
+    padding: 12px 25px;
+    margin: 5px 25px;
+    border: 2px solid pink;
+    border-radius: 30px;
+    box-shadow: 0 10px 10px -8px rgba(0, 0, 0, 0.78);
+    color: rgb(182, 25, 25);
+    transition: 0.4s;
+}
+
+.nav-links li a:hover {
+    background-color: rgb(236, 168, 179);
+    color: white;
+}
+
+/* Mobile Menu */
+.togglebtn {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    display: none;
+}
+
+.togglebtn span {
+    display: block;
+    background-color: rgb(224, 103, 103);
+    margin: 5px 0px;
+    width: 100%;
+    height: 3px;
+    transition: 0.3s;
+}
+
+/* ==================== HERO SECTION ==================== */
+#hero {
+    min-height: calc(100vh - 120px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 0 32px;
+}
+
+.hero-name {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0.5rem 0 1rem;
+}
+
+.hero-name span {
+    color: salmon;
+}
+
+.hero-right img {
+    width: 75%;
+    border-radius: 700px;
+    margin-left: 95px;
+}
+
+/* ==================== BUTTONS ==================== */
+.btn1 {
+    padding: 15px 20px;
+    background-color: white;
+    border: 2px solid pink;
+    border-radius: 8px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: 1s ease;
+    cursor: pointer;
+    color: rgb(201, 9, 41);
+}
+
+.btn1:hover {
+    background-color: pink;
+    color: white;
+}
+
+.yh {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* ==================== SECTION TITLES ==================== */
+.pre-tittle {
+    text-transform: uppercase;
+    letter-spacing: 0.5rem;
+    color: rgb(224, 138, 154);
+    position: relative;
+    padding-left: 40px;
+    width: fit-content;
+    font-weight: 400;
+    font-size: 0.9rem;
+}
+
+.pre-tittle::before {
+    content: "";
+    width: 30px;
+    height: 1px;
+    background: gainsboro;
+    position: absolute;
+    display: block;
+    left: 0;
+    top: 50%;
+}
+
+.section-tittle {
+    margin: 1rem 0 4rem;
+    font-size: 2rem;
+}
+
+.profile-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 10px palevioletred;
+    text-align: center;
+    margin: auto
+}
+
+.profile-card p {
+    line-height: 1.8;
+    text-align: center;
+}
+
+.education-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: rgb(193, 29, 57);
+}
+
+/* ==================== EDUCATION / PORTFOLIO BOXES ==================== */
+.education-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.education-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px palevioletred;
+    width: calc(33.333% - 30px);
+    min-width: 250px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px palevioletred;
+}
+
+.education-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.education-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.education-info h4 {
+    font-size: 14px;
+    color: #999;
+}
+
+/* ==================== MEMORIES BOX (Galeri Foto) ==================== */
+.memories-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.memories-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px palevioletred;
+    width: calc(33.333% - 25px);
+    min-width: 250px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.memories-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px palevioletred;
+}
+
+.memories-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ==================== SERVICES SECTION ==================== */
+.services-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.services-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.service-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px palevioletred;
+    text-align: center;
+    padding: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px palevioletred;
+}
+
+.service-icon svg {
+    fill: rgb(226, 108, 127);
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.service-box h4 {
+    font-size: 24px;
+    margin: 15px 0;
+    color: rgb(193, 29, 57);
+}
+
+.service-box p {
+    line-height: 1.6;
+    color: #666;
+}
+
+/* ==================== PORTFOLIO PAGE ==================== */
+.portfolio-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.portfolio-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* ==================== CONTACT SECTION ==================== */
+#contact {
+    padding: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+}
+
+.contact-form div {
+    margin-bottom: 1.4rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.75rem 1.3rem;
+    font-family: "Roboto", sans-serif;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border: 1px solid rgb(193, 29, 57);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 0.75rem 1.3rem;
+    background-color: rgb(193, 29, 57);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.btn-submit:hover {
+    background: rgb(99, 5, 21);
+}
+
+.contact-item {
+    display: flex;
+    gap: 1.5rem;
+    margin: 2rem 0;
+    align-items: center;
+}
+
+.contact-item-icon svg {
+    fill: rgb(193, 29, 57);
+    width: 32px;
+    height: 32px;
+}
+
+.contact-item-detail h4 {
+    margin-bottom: 0.6rem;
+    color: rgb(193, 29, 57);
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    padding: 20px;
+    background-color: rgb(161, 10, 35);
+    text-align: center;
+    font-weight: bold;
+    margin-top: 50px;
+}
+
+footer p {
+    color: #fff;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+    .togglebtn {
+        display: block;
+    }
+    
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 110px;
+        right: 0;
+        width: 60%;
+        background-color: white;
+        flex-direction: column;
+        padding: 25px;
+        box-shadow: 5px 13px 30px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        z-index: 100;
+    }
+    
+    .nav-links.open {
+        display: flex;
+    }
+    
+    .nav-links li a {
+        display: block;
+        text-align: center;
+        margin: 10px;
+    }
+    
+    #hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        min-height: auto;
+        padding: 50px 20px;
+    }
+    
+    .hero-right img {
+        margin-left: 0;
+        margin-top: 30px;
+        width: 60%;
+    }
+    
+    .yh {
+        justify-content: center;
+    }
+    
+    .education-box,
+    .memories-box {
+        width: calc(50% - 30px);
+    }
+    
+    .pre-tittle {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .education-box,
+    .memories-box {
+        width: 100%;
+    }
+    
+    .contact {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-item {
+        margin: 1.5rem;
+    }
+    
+    .hero-name {
+        font-size: 2rem;
+    }
+    
+    .btn1 {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    
+    .yh {
+        gap: 15px;
+    }
+}
+
+.services-section {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.services-section h1 {
+    text-align: center;
+    color: rgb(193, 29, 57);
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+/* Membuat kotak services ke bawah dan simetris */
+.services-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.service-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px palevioletred;
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: rgb(193, 29, 57);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ==================== PROFILE PAGE STYLES ==================== */
+
+/* Container utama profile */
+.profile-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Card about me */
+.profile-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px palevioletred;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Judul About me */
+.profile-title {
+    color: rgb(193, 29, 57);
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-align: center;
+}
+
+/* Teks deskripsi */
+.profile-text {
+    color: #666;
+    line-height: 1.8;
+    text-align: center;
+    margin: 0;
+}
+
+/* Judul Pendidikan */
+.education-main-title {
+    color: rgb(193, 29, 57);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+/* Container daftar pendidikan */
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+/* Card pendidikan */
+.education-item {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px palevioletred;
+    width: 100%;
+    max-width: 500px;
+    border-left: 5px solid rgb(193, 29, 57);
+    text-align: center;
+}
+
+/* Judul sekolah */
+.education-item-title {
+    color: rgb(193, 29, 57);
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+/* Tahun pendidikan */
+.education-item-year {
+    color: #999;
+    margin: 0;
+}
+
+/* Jurusan (khusus SMK) */
+.education-item-major {
+    color: #999;
+    margin: 5px 0 0;
+    font-size: 14px;
+}
